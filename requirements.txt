@@ -11,10 +11,10 @@ XlsxWriter>=3.1
 # xlrd>=2.0  # optional: legacy .xls input
 
 # Chart image export for the PDF report (optional: the app falls back to HTML charts)
-# kaleido>=0.2.1  # optional: PNG chart export
+kaleido>=0.2.1  # optional: PNG chart export
 
 # PDF report
-# reportlab>=3.6  # optional: direct PDF export
+reportlab>=3.6  # optional: direct PDF export
 
 # Tests only
 pytest>=7.4
