@@ -120,6 +120,12 @@ def _looks_dateish(non_null: pd.Series) -> bool:
     # Long values are descriptions, not dates; this keeps the check cheap.
     if sample.str.len().mean() > 32:
         return False
+    # Short numeric ranges (e.g. 1-10, 11-20) are ambiguous, not reliable dates.
+    # Newer Pandas can parse some of these as dates; keep them categorical.
+    # Four-digit year/month strings are not covered by this range pattern.
+    short_ranges = sample.str.fullmatch(r"\s*[+-]?\d{1,3}(?:\.\d+)?\s*[-–—]\s*[+-]?\d{1,3}(?:\.\d+)?\s*")
+    if short_ranges.mean() >= 0.8:
+        return False
     hits = sample.str.contains(r"[-/:T ]", regex=True).mean()
     month_hits = sample.str.contains(MONTH_HINT).mean()
     all_year_like = sample.str.fullmatch(r"\d{4}").mean()

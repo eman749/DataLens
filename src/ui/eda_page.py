@@ -147,10 +147,8 @@ def _group_by(df: pd.DataFrame, profile) -> None:
     if not table.empty:
         chart_column = st.selectbox("Plot aggregation", [c for c in table.columns if c not in by], key="eda-group-chart-value")
         top = table.sort_values(chart_column, ascending=False).head(15)
-        labels = top[by].apply(
-            lambda row: " | ".join(str(value) for value in row),
-            axis=1
-        )
+        # Pandas string dtypes may preserve missing values as NA, even after conversion.
+        labels = top[by].astype("string").fillna("(Missing)").agg(" | ".join, axis=1)
         values_to_plot = pd.Series(top[chart_column].to_numpy(), index=labels)
         components.plot(
             charts.values_bar(values_to_plot, title=f"{chart_column} by {', '.join(by)}",

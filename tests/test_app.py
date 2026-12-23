@@ -103,3 +103,22 @@ def test_visualization_menu_is_limited_to_assignment_chart_types(sample_frame):
     app.radio(key="nav").set_value("Data Cleaning").run()
     assert not app.exception
     assert all(expander.label != "Missing-value map" for expander in app.expander)
+
+
+def test_eda_groupby_missing_labels():
+    """Missing categorical values must not break single/multi-column chart labels."""
+    df = pd.DataFrame({
+        "Group": ["A", None, "B", "A", None, "B"],
+        "Region": [None, "East", "West", "East", None, "West"],
+        "Score": [10, 90, 30, 20, 80, 40],
+    })
+    app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120)
+    app.session_state["df"] = df
+    app.session_state["raw_df"] = df
+    app.session_state["dataset_name"] = "missing-groups.csv"
+    app.session_state["nav"] = "Exploratory Data Analysis"
+    app.run()
+    assert not app.exception and not app.error
+    app.multiselect(key="eda-groupby").set_value(["Group", "Region"]).run()
+    assert not app.exception and not app.error
+    pd.testing.assert_frame_equal(app.session_state["df"], df)

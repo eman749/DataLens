@@ -46,3 +46,11 @@ The team must push its chosen final folder to GitHub and download the revised ed
 The chart menu was reordered to the exact seven requested types (Bar Chart, Pie Chart, Scatter Plot, Correlation Heatmap, Line Chart, Box Plot, Histogram). Removed the non-correlation missing-value heatmap and donut variant; missing-value tables, percentage bar chart and cleaning controls are retained. Histogram no longer has an additional marginal box plot. The survey report was regenerated with the same numbers and a standalone histogram. A new AppTest opens each of the seven options on the retail-order sample, verifies figure generation and checks that the cleaning page no longer offers the extra heatmap.
 
 Follow-up result: **62 passed, 1 dependency deprecation warning** (9.03 seconds). Earlier acceptance checks and the 61-test result above describe the preceding revision.
+
+## Follow-up: Pandas compatibility (22 December 2026)
+
+- Fixed an EDA group-by chart rendering error when one or more grouping values are missing. Grouping retains actual null values across Pandas versions; chart labels display them as `(Missing)`. This does not change the source or cleaned dataset.
+- Prevented ambiguous short numeric ranges such as `1-10` from being inferred as dates in newer Pandas versions.
+- Added an AppTest regression covering missing values in single- and multi-column group-by charts and verifying that the working dataset remains unchanged.
+- Full automated suite: **63 passed with Pandas 3.1.2** (one upstream Excel deprecation warning), and **63 passed with Pandas 2.2.3**. The actual 10,000-row cleaned survey also rendered EDA successfully in AppTest, including Age/Country grouping.
+- No new mandatory dependencies; Windows execution still needs to be confirmed by the team. The original 62-test presentation/documentation evidence records the preceding revision.

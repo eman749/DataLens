@@ -152,7 +152,8 @@ def groupby_table(
     for col in values:
         work[col] = _numeric(work[col])
     for col in by:
-        work[col] = work[col].astype(str)
+        # Preserve missing groups consistently across Pandas versions.
+        work[col] = work[col].astype("string")
     grouped = work.groupby(by, dropna=False)[values].agg(aggs)
     if isinstance(grouped.columns, pd.MultiIndex):
         grouped.columns = [f"{value} ({agg})" for value, agg in grouped.columns]
