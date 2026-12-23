@@ -1,0 +1,423 @@
+order_id,order_date,region,channel,product_category,units,unit_price,discount_pct,revenue,customer_segment,satisfaction,returned,flags
+ORD-10000,2025-06-20,Alexandria,Web,Laptop,9,233.2,10,1888.92,Consumer,5,yes,insurance
+ORD-10001,2025-08-08,Cairo,Partner,Laptop,2,1803.31,15,3065.63,Consumer,3,no,express
+ORD-10002,2025-01-29,Aswan,Store,Headphones,3,1054.86,10,2848.12,Enterprise,4,yes,
+ORD-10003,2025-11-29,Alexandria,Web,Docking station,1,1198.98,5,1139.03,Small business,1,no,
+ORD-10004,2025-08-26,Giza,Mobile app,Webcam,4,210.61,0,842.44,Small business,2,no,
+ORD-10005,2025-02-12,Cairo,Mobile app,Keyboard,3,1777.22,5,5065.08,Small business,4,no,express;insurance
+ORD-10006,2025-07-04,Aswan,Partner,Laptop,2,1798.21,5,3416.6,Enterprise,4,yes,express;insurance
+ORD-10007,2025-06-13,Aswan,Partner,Keyboard,7,1692.15,0,11845.05,Consumer,,no,
+ORD-10008,2025-03-06,Mansoura,Store,Monitor,4,792.13,20,2534.82,Small business,4,no,
+ORD-10009,2025-05-28,Alexandria,Store,Webcam,7,1875.1,15,11156.84,Consumer,5,no,express
+ORD-10010,2025-03-24,Alexandria,Web,Headphones,3,543.45,0,1630.35,Consumer,2,no,express;insurance
+ORD-10011,2025-09-26,Aswan,Web,Headphones,9,781.98,5,6685.93,Consumer,,no,express
+ORD-10012,2025-02-09,Alexandria,Web,Keyboard,1,248.38,10,223.54,Enterprise,4,no,express;gift-wrap
+ORD-10013,2025-02-11,Alexandria,Mobile app,Webcam,5,1818.06,10,8181.27,Small business,4,yes,insurance
+ORD-10014,2025-09-08,Mansoura,Mobile app,Laptop,6,1422.25,5,8106.82,Consumer,4,yes,
+ORD-10015,2025-07-10,Alexandria,Web,Docking station,5,1860.44,20,7441.76,Consumer,5,no,gift-wrap;insurance
+ORD-10016,2025-04-30,Aswan,Store,Webcam,4,1188.34,20,3802.69,Small business,5,no,express;insurance
+ORD-10017,2025-05-02,Alexandria,Store,Webcam,1,1880.87,20,1504.7,Enterprise,5,no,
+ORD-10018,2025-07-01,Mansoura,Store,Keyboard,2,465.65,0,931.3,Small business,2,no,
+ORD-10019,2025-11-14,Cairo,Store,Webcam,2,1595.75,0,3191.5,Consumer,5,no,insurance
+ORD-10020,2025-11-27,Giza,Partner,Headphones,7,1427.77,0,9994.39,Consumer,4,no,express
+ORD-10021,2025-11-04,Mansoura,Mobile app,Docking station,8,1269.37,0,10154.96,Consumer,4,yes,express;insurance
+ORD-10022,2025-02-27,Aswan,Mobile app,Headphones,4,1580.13,0,6320.52,Enterprise,5,no,express
+ORD-10023,2025-11-02,Giza,Partner,Monitor,1,1734.43,0,1734.43,Enterprise,1,no,express
+ORD-10024,2025-10-01,  aswan ,Partner,Monitor,1,1487.91,0,1487.91,Enterprise,,yes,express;gift-wrap
+ORD-10025,2025-06-21,Aswan,Partner,Laptop,9,164.55,0,1480.95,Enterprise,4,no,express;gift-wrap
+ORD-10026,2025-02-07,Mansoura,Mobile app,Webcam,5,892.32,10,4015.44,Enterprise,5,no,express
+ORD-10027,2025-08-23,Alexandria,Partner,Headphones,6,193.48,0,1160.88,Consumer,5,no,express
+ORD-10028,2025-12-01,Giza,Mobile app,Headphones,4,1433.9,0,5735.6,Enterprise,,no,express
+ORD-10029,2025-03-29,Mansoura,Partner,Keyboard,7,420.17,0,2941.19,Small business,2,yes,
+ORD-10030,2025-08-28,Mansoura,Partner,Keyboard,9,1208.03,10,9785.04,Consumer,4,no,express;gift-wrap
+ORD-10031,2025-05-21,  giza ,Mobile app,Keyboard,3,1568.39,20,3764.14,Consumer,5,no,
+ORD-10032,2025-09-26,Aswan,Store,Laptop,5,165.85,15,704.86,Consumer,4,no,express;insurance
+ORD-10033,2025-02-20,Giza,Mobile app,Laptop,5,1647.51,5,195641.75,Enterprise,1,no,express
+ORD-10034,2025-01-28,Aswan,Web,Monitor,5,152.7,0,763.5,Small business,5,no,insurance
+ORD-10035,2025-09-19,Alexandria,Web,Keyboard,1,88.24,15,75.0,Consumer,5,no,insurance
+ORD-10036,2025-03-01,Mansoura,Partner,Docking station,5,1325.44,0,6627.2,Small business,4,no,express;gift-wrap
+ORD-10037,2025-03-13,Cairo,Store,Headphones,3,161.94,15,412.95,Enterprise,5,no,gift-wrap;insurance
+ORD-10038,2025-01-29,Mansoura,Store,Headphones,1,544.37,0,544.37,Consumer,2,no,gift-wrap;insurance
+ORD-10039,2025-04-27,Giza,Store,Headphones,2,933.34,10,1680.01,Consumer,5,yes,gift-wrap;insurance
+ORD-10040,2025-02-20,Alexandria,Web,Headphones,1,611.35,15,519.65,Small business,4,no,express;insurance
+ORD-10041,2025-09-16,Alexandria,Mobile app,Laptop,9,1214.29,15,9289.32,Enterprise,4,yes,
+ORD-10042,2025-12-01,Alexandria,Web,Monitor,6,1825.51,5,10405.41,Enterprise,3,yes,
+ORD-10043,2025-05-11,Mansoura,Partner,Laptop,9,1712.06,0,15408.54,Small business,4,no,express;gift-wrap
+ORD-10044,2025-05-21,Alexandria,Mobile app,Monitor,8,968.87,5,7363.41,Enterprise,5,yes,express;insurance
+ORD-10045,2025-12-01,Alexandria,Mobile app,Keyboard,5,1258.82,15,5349.98,Small business,4,yes,express;gift-wrap
+ORD-10046,2025-09-11,Giza,Web,Webcam,4,1303.3,0,5213.2,Small business,5,no,insurance
+ORD-10047,2025-03-07,Aswan,Web,Headphones,1,592.84,0,592.84,Small business,,no,express
+ORD-10048,2025-04-23,Cairo,Mobile app,Webcam,9,541.73,0,4875.57,Enterprise,5,yes,gift-wrap;insurance
+ORD-10049,2025-05-04,Mansoura,Partner,Headphones,1,352.68,5,335.05,Enterprise,1,no,express
+ORD-10050,2025-08-07,Giza,Web,Keyboard,1,657.17,0,657.17,Enterprise,4,no,express;gift-wrap
+ORD-10051,2025-06-03,Giza,Partner,Headphones,2,723.71,5,1375.05,Consumer,3,no,express;gift-wrap
+ORD-10052,2025-06-01,Alexandria,Store,Headphones,9,640.71,20,4613.11,Enterprise,1,yes,insurance
+ORD-10053,2025-10-16,Aswan,Web,Laptop,7,889.58,20,4981.65,Consumer,5,no,
+ORD-10054,2025-03-12,Alexandria,Store,Keyboard,5,530.57,15,2254.92,Enterprise,5,no,express
+ORD-10055,2025-06-09,Mansoura,Partner,Laptop,3,1243.5,0,3730.5,Small business,,no,gift-wrap;insurance
+ORD-10056,2025-08-24,Mansoura,Mobile app,Monitor,2,381.44,10,686.59,Small business,5,no,
+ORD-10057,2025-04-19,Cairo,Partner,Headphones,7,1432.35,0,10026.45,Small business,2,yes,gift-wrap;insurance
+ORD-10058,2025-10-27,Giza,Mobile app,Laptop,5,1710.09,5,8122.93,Small business,,no,express;gift-wrap
+ORD-10059,2025-03-12,Cairo,Partner,Docking station,8,60.33,5,458.51,Consumer,,no,express;gift-wrap
+ORD-10060,2025-04-30,Alexandria,Web,Webcam,8,216.41,20,1385.02,Enterprise,4,no,express;gift-wrap
+ORD-10061,2025-12-02,Giza,Store,Docking station,7,1345.39,0,9417.73,Small business,5,no,gift-wrap;insurance
+ORD-10062,2025-04-30,  aswan ,Store,Headphones,5,1824.45,15,7753.91,Enterprise,5,no,express
+ORD-10063,2025-10-13,  alexandria ,Partner,Webcam,5,161.77,0,808.85,Small business,1,yes,express
+ORD-10064,2025-08-11,Giza,Web,Webcam,6,1381.73,0,8290.38,Small business,5,yes,express;insurance
+ORD-10065,2025-09-21,Cairo,Mobile app,Keyboard,4,484.69,0,1938.76,Enterprise,5,yes,insurance
+ORD-10066,2025-11-14,Alexandria,Partner,Headphones,1,1805.72,0,1805.72,Consumer,3,no,
+ORD-10067,2025-03-19,Mansoura,Web,Monitor,7,887.34,15,5279.67,Consumer,4,yes,gift-wrap;insurance
+ORD-10068,2025-04-13,Alexandria,Partner,Laptop,5,1282.55,5,6092.11,Consumer,2,no,express;gift-wrap
+ORD-10069,2025-01-07,Cairo,Store,Headphones,2,1092.48,20,1747.97,Small business,2,no,express;gift-wrap
+ORD-10070,2025-01-31,Mansoura,Partner,Monitor,6,730.22,5,4162.25,Enterprise,1,no,insurance
+ORD-10071,2025-01-26,  mansoura ,Web,Laptop,5,418.69,0,2093.45,Small business,2,no,gift-wrap;insurance
+ORD-10072,2025-11-17,Cairo,Store,Keyboard,5,66.94,20,267.76,Consumer,4,yes,express;gift-wrap
+ORD-10073,2025-09-06,Mansoura,Partner,Keyboard,7,1559.23,0,10914.61,Enterprise,4,yes,gift-wrap;insurance
+ORD-10074,2025-03-24,Aswan,Store,Headphones,6,1502.25,10,8112.15,Consumer,5,no,express
+ORD-10075,2025-08-02,Cairo,Partner,Docking station,9,659.4,5,5637.87,Enterprise,4,no,express;gift-wrap
+ORD-10076,2025-04-22,Cairo,Partner,Monitor,4,304.59,5,1157.44,Small business,5,yes,gift-wrap;insurance
+ORD-10077,2025-05-29,Aswan,Store,Webcam,5,426.51,0,2132.55,Small business,5,no,
+ORD-10078,2025-04-12,Giza,Store,Monitor,9,1028.41,15,7867.34,Consumer,,yes,express;gift-wrap
+ORD-10079,2025-09-06,Alexandria,Store,Laptop,5,488.52,0,2442.6,Small business,5,yes,
+ORD-10080,2025-04-07,Mansoura,Web,Laptop,6,460.47,0,2762.82,Small business,3,no,express;gift-wrap
+ORD-10081,2025-11-08,Alexandria,Store,Headphones,6,400.67,0,2404.02,Enterprise,3,no,insurance
+ORD-10082,2025-02-07,Mansoura,Partner,Webcam,9,344.38,10,2789.48,Enterprise,4,no,gift-wrap;insurance
+ORD-10083,2025-08-03,Giza,Partner,Laptop,5,1431.42,0,7157.1,Enterprise,3,no,express
+ORD-10084,2025-07-25,Mansoura,Web,Headphones,3,839.71,20,2015.3,Consumer,2,no,express
+ORD-10085,2025-01-13,Cairo,Partner,Laptop,6,1416.54,0,8499.24,Enterprise,5,no,express
+ORD-10086,2025-02-09,Cairo,Mobile app,Keyboard,3,1600.62,0,4801.86,Consumer,,no,
+ORD-10087,2025-11-27,Mansoura,Mobile app,Webcam,4,1202.74,10,4329.86,Enterprise,,no,express
+ORD-10088,2025-01-27,Mansoura,Mobile app,Headphones,6,286.42,0,1718.52,Enterprise,5,yes,express;insurance
+ORD-10089,2025-01-25,Giza,Partner,Docking station,5,1254.21,0,6271.05,Enterprise,1,no,gift-wrap;insurance
+ORD-10090,2025-08-22,Aswan,Web,Laptop,8,916.1,5,6962.36,Small business,,no,insurance
+ORD-10091,2025-03-01,Cairo,Partner,Keyboard,2,1536.2,10,2765.16,Enterprise,3,yes,express
+ORD-10092,2025-02-17,Giza,Web,Laptop,9,1706.56,15,13055.18,Consumer,4,yes,
+ORD-10093,2025-03-03,Alexandria,Partner,Keyboard,3,1322.49,15,3372.35,Enterprise,4,no,gift-wrap;insurance
+ORD-10094,2025-03-28,Giza,Store,Headphones,3,527.66,5,1503.83,Small business,5,no,gift-wrap;insurance
+ORD-10095,2025-01-24,Alexandria,Mobile app,Webcam,5,1310.61,5,6225.4,Enterprise,5,yes,express;gift-wrap
+ORD-10096,2025-11-27,Giza,Partner,Docking station,9,1127.28,0,10145.52,Small business,1,no,insurance
+ORD-10097,2025-07-13,Aswan,Store,Laptop,8,483.29,10,3479.69,Enterprise,3,no,gift-wrap;insurance
+ORD-10098,2025-06-13,Aswan,Store,Webcam,1,1434.7,0,1434.7,Enterprise,1,no,gift-wrap;insurance
+ORD-10099,2025-01-30,Alexandria,Web,Laptop,1,64.81,0,64.81,Small business,2,no,
+ORD-10100,2025-06-09,Aswan,Store,Docking station,8,351.87,0,2814.96,Small business,5,no,express;gift-wrap
+ORD-10101,2025-02-07,Alexandria,Store,Headphones,5,1839.53,0,9197.65,Enterprise,2,no,
+ORD-10102,2025-09-15,Alexandria,Web,Laptop,1,1038.01,5,986.11,Consumer,4,yes,express;gift-wrap
+ORD-10103,2025-11-15,Aswan,Mobile app,Monitor,7,427.11,10,2690.79,Enterprise,1,no,gift-wrap;insurance
+ORD-10104,2025-02-07,Giza,Partner,Webcam,9,71.68,20,516.1,Enterprise,,yes,express;insurance
+ORD-10105,2025-08-25,Alexandria,Web,Keyboard,4,1245.0,0,4980.0,Small business,5,yes,express;insurance
+ORD-10106,2025-10-16,Mansoura,Store,Keyboard,4,217.17,10,19545.25,Enterprise,5,no,express
+ORD-10107,2025-03-28,Giza,Partner,Keyboard,4,758.19,20,2426.21,Enterprise,,no,express;insurance
+ORD-10108,2025-01-09,Cairo,Mobile app,Docking station,5,1512.13,5,7182.62,Consumer,4,no,express;gift-wrap
+ORD-10109,2025-01-19,Cairo,Mobile app,Keyboard,3,1349.36,0,4048.08,Enterprise,3,yes,express;gift-wrap
+ORD-10110,2025-02-08,Aswan,Mobile app,Docking station,2,1678.67,20,2685.87,Consumer,1,yes,express
+ORD-10111,2025-04-20,  cairo ,Web,Webcam,5,937.89,0,4689.45,Small business,5,no,gift-wrap;insurance
+ORD-10112,2025-08-10,  giza ,Store,Keyboard,1,1377.0,0,1377.0,Enterprise,,no,express;insurance
+ORD-10113,2025-01-21,  mansoura ,Web,Keyboard,8,1356.57,10,9767.3,Consumer,4,no,insurance
+ORD-10114,2025-01-06,Aswan,Web,Laptop,6,963.11,5,5489.73,Enterprise,4,no,gift-wrap;insurance
+ORD-10115,2025-09-26,Giza,Mobile app,Keyboard,4,1786.45,0,7145.8,Small business,4,yes,express;insurance
+ORD-10116,2025-10-20,Cairo,Store,Laptop,7,1768.45,15,10522.28,Consumer,3,no,gift-wrap;insurance
+ORD-10117,2025-05-20,Mansoura,Mobile app,Headphones,4,1796.81,0,7187.24,Enterprise,3,no,gift-wrap;insurance
+ORD-10118,2025-09-30,Alexandria,Partner,Webcam,9,1425.26,0,12827.34,Consumer,5,no,gift-wrap;insurance
+ORD-10119,2025-08-30,Alexandria,Store,Keyboard,3,1390.94,0,4172.82,Consumer,2,no,gift-wrap;insurance
+ORD-10120,2025-04-12,Giza,Web,Monitor,2,419.59,0,839.18,Small business,5,no,gift-wrap;insurance
+ORD-10121,2025-04-16,Cairo,Web,Keyboard,4,1688.86,5,6417.67,Enterprise,1,no,express
+ORD-10122,2025-09-19,Giza,Mobile app,Keyboard,7,70.15,0,491.05,Consumer,1,no,express;insurance
+ORD-10123,2025-11-30,Aswan,Mobile app,Webcam,2,895.18,0,1790.36,Consumer,4,no,insurance
+ORD-10124,2025-11-24,Alexandria,Partner,Headphones,8,96.17,20,615.49,Consumer,4,no,insurance
+ORD-10125,2025-09-13,  cairo ,Mobile app,Monitor,4,1015.36,0,4061.44,Enterprise,,no,insurance
+ORD-10126,2025-09-25,Cairo,Store,Docking station,6,815.04,5,4645.73,Enterprise,4,no,express;gift-wrap
+ORD-10127,2025-11-16,Giza,Store,Keyboard,7,795.42,0,5567.94,Enterprise,1,no,gift-wrap;insurance
+ORD-10128,2025-03-02,Alexandria,Partner,Docking station,4,1889.38,5,7179.64,Consumer,4,no,express;insurance
+ORD-10129,2025-04-14,Mansoura,Mobile app,Monitor,6,1285.51,20,6170.45,Small business,1,no,
+ORD-10130,2025-03-11,Mansoura,Mobile app,Keyboard,7,1324.91,5,8810.65,Enterprise,,yes,gift-wrap;insurance
+ORD-10131,2025-07-08,Alexandria,Store,Headphones,8,848.43,15,5769.32,Small business,2,no,insurance
+ORD-10132,2025-02-04,Cairo,Store,Monitor,9,1589.64,15,12160.75,Consumer,3,no,express;insurance
+ORD-10133,2025-06-05,Giza,Mobile app,Monitor,3,1488.4,0,4465.2,Enterprise,5,no,express
+ORD-10134,2025-11-14,Aswan,Web,Webcam,9,1510.06,20,10872.43,Enterprise,,no,express;gift-wrap
+ORD-10135,2025-08-18,Cairo,Store,Headphones,4,1581.78,5,6010.76,Small business,3,no,express
+ORD-10136,2025-09-14,Alexandria,Web,Monitor,6,921.05,10,4973.67,Small business,5,no,insurance
+ORD-10137,2025-08-08,Cairo,Store,Webcam,1,97.83,0,97.83,Enterprise,2,yes,insurance
+ORD-10138,2025-09-11,  alexandria ,Partner,Webcam,3,683.04,20,1639.3,Enterprise,2,no,
+ORD-10139,2025-04-23,Giza,Partner,Keyboard,9,157.01,0,1413.09,Small business,,no,
+ORD-10140,2025-05-25,Aswan,Mobile app,Webcam,8,1517.19,0,12137.52,Enterprise,5,no,express;insurance
+ORD-10141,2025-02-19,Cairo,Partner,Docking station,1,793.21,0,19830.25,Enterprise,5,no,express;insurance
+ORD-10142,2025-02-05,Aswan,Partner,Docking station,3,1213.34,15,3094.02,Consumer,4,no,express;insurance
+ORD-10143,2025-11-26,Mansoura,Mobile app,Laptop,3,1659.34,5,4729.12,Consumer,3,no,gift-wrap;insurance
+ORD-10144,2025-10-20,Giza,Mobile app,Headphones,1,646.0,5,613.7,Enterprise,3,no,
+ORD-10145,2025-01-26,Cairo,Partner,Docking station,7,881.51,0,6170.57,Small business,4,no,
+ORD-10146,2025-02-27,Cairo,Mobile app,Monitor,1,845.68,0,845.68,Consumer,4,yes,express;gift-wrap
+ORD-10147,2025-03-13,  mansoura ,Mobile app,Headphones,3,1757.96,0,5273.88,Small business,4,yes,express;insurance
+ORD-10148,2025-10-18,Mansoura,Store,Laptop,1,80.98,0,80.98,Small business,4,no,gift-wrap;insurance
+ORD-10149,2025-11-09,Alexandria,Partner,Docking station,1,641.95,10,577.76,Consumer,,no,express;gift-wrap
+ORD-10150,2025-07-10,Alexandria,Partner,Headphones,7,1491.69,5,9919.74,Small business,2,no,express;gift-wrap
+ORD-10151,2025-11-20,Aswan,Web,Monitor,5,1135.79,0,5678.95,Small business,1,no,gift-wrap;insurance
+ORD-10152,2025-01-06,Giza,Partner,Monitor,1,590.88,0,590.88,Enterprise,4,no,express;insurance
+ORD-10153,2025-09-18,Giza,Partner,Headphones,4,1509.35,15,5131.79,Enterprise,5,no,express;gift-wrap
+ORD-10154,2025-07-27,Mansoura,Store,Docking station,1,1516.66,5,1440.83,Consumer,2,yes,insurance
+ORD-10155,2025-10-29,Aswan,Store,Headphones,9,1144.36,0,10299.24,Enterprise,4,no,gift-wrap;insurance
+ORD-10156,2025-07-10,Aswan,Partner,Docking station,3,513.2,5,1462.62,Enterprise,4,no,insurance
+ORD-10157,2025-02-16,Alexandria,Web,Keyboard,5,1015.8,0,5079.0,Enterprise,5,no,
+ORD-10158,2025-04-25,Giza,Store,Headphones,2,1801.56,20,2882.5,Consumer,4,no,gift-wrap;insurance
+ORD-10159,2025-04-18,Alexandria,Web,Laptop,1,1085.58,20,868.46,Enterprise,,yes,express;insurance
+ORD-10160,2025-07-28,Cairo,Web,Keyboard,6,1098.64,15,5603.06,Small business,1,no,express
+ORD-10161,2025-07-14,Alexandria,Mobile app,Monitor,1,1792.75,0,1792.75,Small business,3,yes,
+ORD-10162,2025-09-10,Cairo,Store,Laptop,4,1305.48,0,5221.92,Small business,,yes,gift-wrap;insurance
+ORD-10163,2025-07-15,Giza,Store,Headphones,7,370.18,0,2591.26,Enterprise,3,no,express
+ORD-10164,2025-01-24,Alexandria,Mobile app,Laptop,6,1695.22,0,10171.32,Consumer,4,no,express;insurance
+ORD-10165,2025-02-13,Mansoura,Store,Monitor,8,272.72,0,2181.76,Consumer,5,yes,express;insurance
+ORD-10166,2025-08-25,Aswan,Partner,Monitor,5,829.6,0,4148.0,Small business,5,no,express
+ORD-10167,2025-05-19,Mansoura,Partner,Headphones,2,342.2,10,615.96,Small business,5,no,express;gift-wrap
+ORD-10168,2025-05-17,Alexandria,Partner,Keyboard,4,1762.15,0,7048.6,Consumer,1,no,express;insurance
+ORD-10169,2025-06-05,Alexandria,Web,Headphones,9,687.27,0,6185.43,Small business,5,no,insurance
+ORD-10170,2025-01-26,Mansoura,Mobile app,Monitor,3,1019.84,0,3059.52,Consumer,5,yes,
+ORD-10171,2025-09-16,Giza,Mobile app,Docking station,4,1132.6,0,113259.99999999999,Enterprise,1,yes,gift-wrap;insurance
+ORD-10172,2025-06-26,Giza,Partner,Laptop,1,813.51,20,650.81,Consumer,5,no,
+ORD-10173,2025-07-12,Cairo,Store,Docking station,1,715.33,5,679.56,Small business,4,yes,express;insurance
+ORD-10174,2025-05-11,Giza,Partner,Docking station,1,596.44,0,596.44,Enterprise,,no,express;gift-wrap
+ORD-10175,2025-10-04,Aswan,Mobile app,Laptop,4,1199.11,0,4796.44,Consumer,5,yes,express;gift-wrap
+ORD-10176,2025-04-15,  giza ,Partner,Docking station,4,1352.87,0,5411.48,Consumer,4,no,gift-wrap;insurance
+ORD-10177,2025-03-10,Mansoura,Store,Laptop,2,283.64,0,567.28,Consumer,5,no,express;insurance
+ORD-10178,2025-10-26,Mansoura,Mobile app,Laptop,7,1336.72,10,8421.34,Consumer,3,no,gift-wrap;insurance
+ORD-10179,2025-06-28,Mansoura,Store,Webcam,7,1611.17,10,10150.37,Enterprise,2,no,express;gift-wrap
+ORD-10180,2025-06-21,Aswan,Store,Monitor,7,1280.14,0,8960.98,Small business,4,yes,insurance
+ORD-10181,2025-04-18,Aswan,Mobile app,Monitor,7,1844.24,20,10327.74,Consumer,,yes,express;gift-wrap
+ORD-10182,2025-11-30,Aswan,Store,Webcam,9,1543.65,0,13892.85,Enterprise,5,yes,express;gift-wrap
+ORD-10183,2025-08-16,Alexandria,Store,Laptop,5,699.5,0,3497.5,Small business,5,yes,
+ORD-10184,2025-10-06,Alexandria,Mobile app,Keyboard,7,1122.31,0,7856.17,Small business,4,no,
+ORD-10185,2025-10-24,Alexandria,Mobile app,Docking station,6,908.03,10,4903.36,Small business,,no,express;gift-wrap
+ORD-10186,2025-05-10,Giza,Partner,Docking station,7,81.86,0,573.02,Enterprise,5,no,gift-wrap;insurance
+ORD-10187,2025-09-14,Giza,Mobile app,Keyboard,1,1480.72,0,1480.72,Enterprise,2,no,express;gift-wrap
+ORD-10188,2025-09-27,Mansoura,Store,Webcam,2,1018.51,15,1731.47,Small business,4,no,express;insurance
+ORD-10189,2025-07-05,Alexandria,Store,Docking station,2,1419.33,15,2412.86,Enterprise,,no,express;insurance
+ORD-10190,2025-11-25,Alexandria,Web,Laptop,7,1468.85,10,9253.75,Small business,1,no,gift-wrap;insurance
+ORD-10191,2025-11-20,Aswan,Partner,Webcam,8,590.04,0,4720.32,Enterprise,1,no,gift-wrap;insurance
+ORD-10192,2025-01-09,Mansoura,Store,Monitor,9,619.42,0,5574.78,Consumer,1,no,gift-wrap;insurance
+ORD-10193,2025-06-20,Aswan,Store,Monitor,7,1699.91,0,11899.37,Small business,5,no,
+ORD-10194,2025-06-14,Aswan,Partner,Docking station,9,1397.89,5,11951.96,Enterprise,2,yes,express;insurance
+ORD-10195,2025-07-04,Mansoura,Web,Docking station,4,242.1,0,968.4,Small business,4,no,insurance
+ORD-10196,2025-07-30,Mansoura,Store,Webcam,9,1433.5,0,12901.5,Consumer,2,no,gift-wrap;insurance
+ORD-10197,2025-09-25,Alexandria,Store,Webcam,6,1569.82,10,8477.03,Enterprise,1,no,gift-wrap;insurance
+ORD-10198,2025-09-24,Alexandria,Mobile app,Headphones,3,170.71,10,460.92,Enterprise,2,yes,insurance
+ORD-10199,2025-01-11,Cairo,Web,Keyboard,7,1609.57,10,253507.25000000003,Consumer,3,no,insurance
+ORD-10200,2025-10-16,Aswan,Mobile app,Docking station,4,816.42,0,3265.68,Consumer,4,yes,express;gift-wrap
+ORD-10201,2025-04-03,Aswan,Partner,Docking station,7,1544.14,0,10808.98,Enterprise,2,no,express
+ORD-10202,2025-07-06,Giza,Store,Webcam,2,1641.16,10,2954.09,Enterprise,5,no,insurance
+ORD-10203,2025-01-16,Cairo,Partner,Docking station,1,868.94,10,782.05,Consumer,5,yes,
+ORD-10204,2025-04-04,  giza ,Partner,Keyboard,7,1168.7,5,7771.86,Enterprise,4,no,insurance
+ORD-10205,2025-11-01,Alexandria,Partner,Webcam,8,101.26,20,648.06,Small business,4,no,insurance
+ORD-10206,2025-04-11,Cairo,Store,Headphones,9,727.8,0,6550.2,Small business,1,no,express;insurance
+ORD-10207,2025-02-08,Cairo,Store,Docking station,4,772.75,5,2936.45,Consumer,5,no,gift-wrap;insurance
+ORD-10208,2025-01-18,Giza,Mobile app,Webcam,3,230.44,0,691.32,Small business,4,no,express
+ORD-10209,2025-03-28,Giza,Partner,Headphones,4,606.95,5,2306.41,Enterprise,5,no,express
+ORD-10210,2025-05-19,Aswan,Store,Docking station,4,803.64,10,2893.1,Enterprise,4,yes,gift-wrap;insurance
+ORD-10211,2025-07-22,Cairo,Mobile app,Keyboard,1,777.48,0,777.48,Consumer,5,no,express;insurance
+ORD-10212,2025-03-02,Cairo,Store,Docking station,5,414.8,15,1762.9,Consumer,5,no,express;insurance
+ORD-10213,2025-07-29,Giza,Partner,Webcam,3,1783.6,0,5350.8,Consumer,2,no,express;insurance
+ORD-10214,2025-08-30,Alexandria,Partner,Keyboard,2,394.25,0,788.5,Small business,5,yes,express;gift-wrap
+ORD-10215,2025-11-13,Alexandria,Store,Monitor,7,1418.52,10,8936.68,Enterprise,4,no,insurance
+ORD-10216,2025-09-29,Giza,Store,Laptop,2,1595.07,20,2552.11,Consumer,3,yes,express;insurance
+ORD-10217,2025-03-03,Cairo,Mobile app,Keyboard,2,827.71,15,1407.11,Enterprise,5,no,express;gift-wrap
+ORD-10218,2025-07-03,Mansoura,Store,Webcam,9,1419.04,20,10217.09,Enterprise,,yes,express;insurance
+ORD-10219,2025-04-21,Mansoura,Mobile app,Headphones,4,140.39,15,477.33,Enterprise,5,no,express
+ORD-10220,2025-11-28,Alexandria,Mobile app,Laptop,3,718.4,5,2047.44,Consumer,5,no,express;insurance
+ORD-10221,2025-09-12,Mansoura,Mobile app,Laptop,9,1332.41,0,11991.69,Consumer,2,no,express;insurance
+ORD-10222,2025-03-19,Aswan,Store,Webcam,2,1068.8,20,1710.08,Small business,4,no,express
+ORD-10223,2025-03-05,  giza ,Partner,Monitor,1,171.01,0,171.01,Small business,4,no,express;gift-wrap
+ORD-10224,2025-03-29,Giza,Store,Keyboard,3,1085.86,0,81439.5,Enterprise,,yes,express;insurance
+ORD-10225,2025-06-24,Aswan,Partner,Headphones,8,409.25,10,2946.6,Enterprise,2,yes,gift-wrap;insurance
+ORD-10226,2025-11-23,Aswan,Store,Webcam,4,203.79,15,692.89,Small business,1,no,gift-wrap;insurance
+ORD-10227,2025-04-11,Aswan,Mobile app,Laptop,5,1425.87,0,7129.35,Consumer,2,no,gift-wrap;insurance
+ORD-10228,2025-03-16,Aswan,Store,Monitor,1,135.91,10,122.32,Consumer,1,yes,insurance
+ORD-10229,2025-08-10,Mansoura,Store,Docking station,2,321.07,0,642.14,Consumer,,no,express;gift-wrap
+ORD-10230,2025-08-19,Mansoura,Store,Laptop,1,1607.11,20,1285.69,Small business,1,no,express;gift-wrap
+ORD-10231,2025-02-03,Aswan,Store,Laptop,8,76.19,20,487.62,Small business,4,no,express;gift-wrap
+ORD-10232,2025-08-20,Aswan,Mobile app,Headphones,2,1058.61,10,1905.5,Enterprise,4,no,
+ORD-10233,2025-02-16,Cairo,Store,Docking station,5,1099.64,5,5223.29,Small business,,no,gift-wrap;insurance
+ORD-10234,2025-10-04,Cairo,Mobile app,Webcam,8,1332.1,0,10656.8,Small business,2,no,
+ORD-10235,2025-05-09,Aswan,Store,Laptop,4,392.12,0,1568.48,Small business,4,no,express;insurance
+ORD-10236,2025-02-23,Alexandria,Store,Webcam,8,477.66,5,3630.22,Small business,4,yes,express;insurance
+ORD-10237,2025-02-12,Mansoura,Web,Webcam,9,247.85,20,1784.52,Enterprise,4,no,insurance
+ORD-10238,2025-02-22,Alexandria,Web,Headphones,4,146.89,0,14688.999999999998,Small business,5,no,express;gift-wrap
+ORD-10239,2025-03-16,Mansoura,Web,Docking station,4,1095.85,15,3725.89,Enterprise,4,no,gift-wrap;insurance
+ORD-10240,2025-01-11,Giza,Store,Docking station,9,1804.37,15,13803.43,Small business,2,yes,
+ORD-10241,2025-06-22,Aswan,Mobile app,Keyboard,6,415.39,5,2367.72,Consumer,,yes,insurance
+ORD-10242,2025-03-03,Cairo,Mobile app,Monitor,9,1773.22,20,12767.18,Enterprise,1,no,gift-wrap;insurance
+ORD-10243,2025-10-08,Giza,Web,Laptop,6,1889.85,5,10772.14,Consumer,3,yes,express
+ORD-10244,2025-11-19,Aswan,Partner,Monitor,8,783.89,20,5016.9,Small business,4,no,
+ORD-10245,2025-04-26,Giza,Web,Monitor,3,1567.29,15,3996.59,Small business,,no,gift-wrap;insurance
+ORD-10246,2025-01-09,Giza,Store,Monitor,1,517.68,10,465.91,Small business,4,no,insurance
+ORD-10247,2025-05-25,Cairo,Store,Keyboard,9,1135.32,0,10217.88,Consumer,3,yes,insurance
+ORD-10248,2025-11-26,Aswan,Store,Keyboard,4,1665.98,0,6663.92,Enterprise,5,no,gift-wrap;insurance
+ORD-10249,2025-09-23,Alexandria,Partner,Keyboard,1,1355.77,15,1152.4,Consumer,,no,express
+ORD-10250,2025-07-03,Alexandria,Web,Webcam,8,805.17,5,6119.29,Enterprise,5,no,express;gift-wrap
+ORD-10251,2025-03-20,Giza,Store,Webcam,9,1272.3,0,11450.7,Enterprise,5,yes,express
+ORD-10252,2025-06-10,Aswan,Partner,Keyboard,7,1387.02,0,9709.14,Small business,2,no,gift-wrap;insurance
+ORD-10253,2025-10-12,Cairo,Store,Monitor,1,461.7,5,438.61,Consumer,5,yes,express
+ORD-10254,2025-02-04,Alexandria,Web,Laptop,6,1382.99,0,8297.94,Consumer,3,no,express
+ORD-10255,2025-06-19,Giza,Web,Webcam,8,805.78,15,5479.3,Small business,4,yes,express;gift-wrap
+ORD-10256,2025-02-19,Aswan,Partner,Docking station,7,532.91,5,3543.85,Enterprise,3,no,express;insurance
+ORD-10257,2025-06-15,Cairo,Store,Monitor,2,94.23,0,188.46,Small business,4,no,insurance
+ORD-10258,2025-07-01,Aswan,Mobile app,Webcam,6,483.21,10,2609.33,Enterprise,,yes,gift-wrap;insurance
+ORD-10259,2025-10-14,Mansoura,Store,Docking station,9,1791.33,0,16121.97,Enterprise,,yes,gift-wrap;insurance
+ORD-10260,2025-03-24,Alexandria,Web,Laptop,3,284.89,10,769.2,Enterprise,4,no,gift-wrap;insurance
+ORD-10261,2025-03-23,Alexandria,Mobile app,Docking station,1,705.52,15,599.69,Enterprise,,no,gift-wrap;insurance
+ORD-10262,2025-07-24,Mansoura,Web,Laptop,1,180.41,15,153.35,Consumer,2,yes,
+ORD-10263,2025-07-17,Mansoura,Partner,Webcam,4,116.5,0,466.0,Consumer,1,no,gift-wrap;insurance
+ORD-10264,2025-04-20,Giza,Store,Keyboard,8,458.56,10,3301.63,Consumer,,no,gift-wrap;insurance
+ORD-10265,2025-05-30,Cairo,Partner,Monitor,3,648.37,10,1750.6,Enterprise,,no,express;gift-wrap
+ORD-10266,2025-04-23,Giza,Partner,Monitor,7,1649.7,0,11547.9,Consumer,4,no,express
+ORD-10267,2025-06-09,Alexandria,Store,Laptop,3,914.64,5,2606.72,Small business,2,no,express;gift-wrap
+ORD-10268,2025-11-01,Alexandria,Web,Laptop,3,988.8,0,2966.4,Consumer,4,yes,gift-wrap;insurance
+ORD-10269,2025-02-08,Cairo,Partner,Monitor,9,848.39,0,7635.51,Enterprise,4,yes,gift-wrap;insurance
+ORD-10270,2025-09-17,Cairo,Mobile app,Monitor,2,562.27,0,28113.5,Consumer,5,yes,express
+ORD-10271,2025-09-23,Cairo,Store,Keyboard,1,659.31,0,659.31,Enterprise,5,no,insurance
+ORD-10272,2025-05-23,Mansoura,Partner,Headphones,3,772.22,5,2200.83,Consumer,4,yes,
+ORD-10273,2025-09-19,Giza,Partner,Monitor,4,1280.71,0,5122.84,Small business,3,yes,express;insurance
+ORD-10274,2025-10-18,Giza,Partner,Docking station,6,898.11,10,121244.75,Enterprise,,no,
+ORD-10275,2025-07-19,Alexandria,Partner,Keyboard,2,784.08,10,1411.34,Enterprise,2,yes,
+ORD-10276,2025-04-30,Aswan,Store,Headphones,6,1020.56,5,5817.19,Enterprise,4,yes,gift-wrap;insurance
+ORD-10277,2025-10-01,Alexandria,Store,Monitor,3,340.52,15,868.33,Small business,3,no,gift-wrap;insurance
+ORD-10278,2025-08-13,Cairo,Store,Headphones,2,731.18,15,1243.01,Enterprise,5,no,express;gift-wrap
+ORD-10279,2025-05-26,Mansoura,Partner,Webcam,2,886.74,5,1684.81,Consumer,4,no,express;insurance
+ORD-10280,2025-03-13,Giza,Mobile app,Docking station,6,1023.03,20,4910.54,Consumer,3,no,
+ORD-10281,2025-05-18,Cairo,Store,Webcam,9,565.26,0,5087.34,Consumer,5,no,
+ORD-10282,2025-11-27,Mansoura,Mobile app,Monitor,7,1823.4,0,12763.8,Enterprise,2,yes,insurance
+ORD-10283,2025-07-17,Giza,Store,Headphones,7,1252.66,20,7014.9,Enterprise,5,no,express
+ORD-10284,2025-11-18,Alexandria,Store,Laptop,4,666.19,0,2664.76,Small business,,no,
+ORD-10285,2025-08-06,Mansoura,Web,Laptop,8,1780.51,15,12107.47,Consumer,1,no,express;gift-wrap
+ORD-10286,2025-08-19,Mansoura,Web,Webcam,4,1422.42,5,5405.2,Small business,5,no,insurance
+ORD-10287,2025-03-07,Cairo,Web,Docking station,1,247.14,0,247.14,Consumer,5,no,express;insurance
+ORD-10288,2025-04-18,Giza,Web,Docking station,7,1612.25,0,11285.75,Small business,3,no,gift-wrap;insurance
+ORD-10289,2025-04-13,Aswan,Mobile app,Docking station,5,1016.82,0,5084.1,Enterprise,5,no,insurance
+ORD-10290,2025-09-24,Mansoura,Store,Keyboard,4,1654.87,20,5295.58,Consumer,5,no,express
+ORD-10291,2025-02-01,Alexandria,Store,Headphones,8,1366.17,0,10929.36,Small business,2,no,express;insurance
+ORD-10292,2025-10-17,Cairo,Web,Docking station,2,812.43,10,1462.37,Consumer,3,no,insurance
+ORD-10293,2025-06-04,Alexandria,Partner,Headphones,8,435.1,0,3480.8,Consumer,1,yes,express
+ORD-10294,2025-02-11,Aswan,Web,Webcam,9,1416.45,0,12748.05,Enterprise,5,no,express
+ORD-10295,2025-03-21,Alexandria,Partner,Laptop,4,1503.02,0,6012.08,Enterprise,5,no,insurance
+ORD-10296,2025-03-26,Cairo,Mobile app,Laptop,3,1598.47,0,4795.41,Small business,2,no,gift-wrap;insurance
+ORD-10297,2025-06-21,Aswan,Mobile app,Webcam,4,780.36,0,3121.44,Consumer,4,no,express;insurance
+ORD-10298,2025-10-12,Cairo,Mobile app,Webcam,3,850.94,15,2169.9,Consumer,3,no,express;insurance
+ORD-10299,2025-04-23,Aswan,Store,Headphones,6,92.7,20,444.96,Small business,4,no,gift-wrap;insurance
+ORD-10300,2025-06-10,Aswan,Web,Monitor,3,925.64,20,2221.54,Consumer,5,no,
+ORD-10301,2025-11-08,Cairo,Store,Monitor,3,1268.02,0,3804.06,Small business,2,no,express
+ORD-10302,2025-06-23,Giza,Store,Laptop,9,897.17,15,6863.35,Small business,4,no,express;gift-wrap
+ORD-10303,2025-01-23,Cairo,Web,Headphones,3,824.2,20,1978.08,Small business,2,no,express
+ORD-10304,2025-02-21,  giza ,Partner,Keyboard,3,540.76,0,1622.28,Small business,4,no,gift-wrap;insurance
+ORD-10305,2025-10-07,Aswan,Partner,Monitor,3,1105.81,0,3317.43,Small business,2,no,insurance
+ORD-10306,2025-10-17,Alexandria,Mobile app,Webcam,9,983.31,0,221244.75000000003,Enterprise,3,no,
+ORD-10307,2025-04-23,Alexandria,Mobile app,Monitor,5,1896.61,5,9008.9,Enterprise,4,no,express;gift-wrap
+ORD-10308,2025-02-18,Aswan,Mobile app,Docking station,9,1367.85,0,12310.65,Consumer,4,no,express;gift-wrap
+ORD-10309,2025-04-26,Aswan,Mobile app,Keyboard,6,214.57,20,1029.94,Small business,4,yes,insurance
+ORD-10310,2025-08-02,Cairo,Mobile app,Monitor,9,1309.0,0,11781.0,Consumer,4,no,express
+ORD-10311,2025-06-24,Cairo,Partner,Laptop,8,1027.02,0,8216.16,Enterprise,4,no,express;gift-wrap
+ORD-10312,2025-07-12,Mansoura,Store,Docking station,3,1538.15,5,4383.73,Small business,,no,express;insurance
+ORD-10313,2025-06-10,Cairo,Mobile app,Headphones,7,1578.32,20,8838.59,Consumer,5,yes,gift-wrap;insurance
+ORD-10314,2025-05-04,Alexandria,Partner,Docking station,4,1674.71,10,6028.96,Enterprise,3,no,insurance
+ORD-10315,2025-11-22,Giza,Partner,Laptop,4,1260.56,20,4033.79,Consumer,1,no,gift-wrap;insurance
+ORD-10316,2025-09-13,  aswan ,Web,Headphones,7,815.88,0,5711.16,Consumer,2,no,gift-wrap;insurance
+ORD-10317,2025-07-26,Mansoura,Store,Keyboard,2,1886.13,0,3772.26,Enterprise,,no,
+ORD-10318,2025-05-09,Cairo,Web,Headphones,3,776.99,0,2330.97,Consumer,2,no,gift-wrap;insurance
+ORD-10319,2025-11-14,Mansoura,Store,Docking station,4,1636.41,0,6545.64,Consumer,3,yes,express;gift-wrap
+ORD-10320,2025-05-11,Mansoura,Store,Webcam,6,1304.29,10,7043.17,Small business,1,no,express;insurance
+ORD-10321,2025-08-07,Cairo,Store,Headphones,5,1822.43,0,9112.15,Enterprise,1,yes,insurance
+ORD-10322,2025-09-15,Giza,Web,Laptop,2,1085.64,5,2062.72,Consumer,4,no,gift-wrap;insurance
+ORD-10323,2025-09-10,  alexandria ,Store,Monitor,4,1141.09,10,4107.92,Enterprise,1,no,
+ORD-10324,2025-11-30,Giza,Mobile app,Keyboard,9,107.48,10,870.59,Small business,4,no,express;insurance
+ORD-10325,2025-07-09,Giza,Partner,Laptop,9,698.93,0,6290.37,Small business,3,no,express;insurance
+ORD-10326,2025-09-29,Alexandria,Web,Docking station,5,1847.52,20,7390.08,Small business,4,no,insurance
+ORD-10327,2025-04-17,Aswan,Partner,Headphones,2,1314.06,0,2628.12,Small business,1,no,express;gift-wrap
+ORD-10328,2025-04-20,Aswan,Partner,Webcam,3,1492.71,0,4478.13,Enterprise,5,no,
+ORD-10329,2025-08-04,Cairo,Store,Webcam,7,1033.99,0,7237.93,Small business,4,no,express;gift-wrap
+ORD-10330,2025-01-27,Aswan,Store,Keyboard,6,548.56,0,3291.36,Enterprise,4,no,express;gift-wrap
+ORD-10331,2025-06-12,Alexandria,Web,Headphones,7,1608.57,20,9007.99,Small business,2,no,insurance
+ORD-10332,2025-06-27,Giza,Mobile app,Docking station,9,821.1,0,7389.9,Small business,2,yes,express;gift-wrap
+ORD-10333,2025-09-20,Cairo,Mobile app,Docking station,7,802.77,10,5057.45,Consumer,4,no,express;insurance
+ORD-10334,2025-05-08,Aswan,Store,Laptop,7,1676.75,0,11737.25,Enterprise,1,no,express;gift-wrap
+ORD-10335,2025-11-10,Aswan,Store,Docking station,4,1723.15,0,6892.6,Consumer,4,no,express;insurance
+ORD-10336,2025-09-27,Cairo,Store,Monitor,1,902.24,20,721.79,Small business,5,yes,
+ORD-10337,2025-10-17,Aswan,Web,Docking station,8,263.4,0,2107.2,Enterprise,2,no,
+ORD-10338,2025-05-03,Alexandria,Mobile app,Keyboard,9,1372.1,0,12348.9,Small business,3,no,gift-wrap;insurance
+ORD-10339,2025-02-07,Giza,Web,Headphones,7,1002.24,10,6314.11,Enterprise,3,no,gift-wrap;insurance
+ORD-10340,2025-05-14,Cairo,Mobile app,Headphones,8,1843.3,15,12534.44,Enterprise,5,no,express
+ORD-10341,2025-03-04,Mansoura,Mobile app,Laptop,9,90.42,20,651.02,Consumer,5,no,
+ORD-10342,2025-06-06,Cairo,Web,Laptop,6,438.38,0,2630.28,Enterprise,5,no,express
+ORD-10343,2025-10-22,Giza,Store,Laptop,1,1420.43,15,1207.37,Consumer,3,no,gift-wrap;insurance
+ORD-10344,2025-03-01,Alexandria,Partner,Headphones,2,1737.57,20,2780.11,Enterprise,4,yes,
+ORD-10345,2025-05-14,Aswan,Store,Keyboard,1,1785.03,0,1785.03,Consumer,1,no,insurance
+ORD-10346,2025-03-15,  alexandria ,Mobile app,Webcam,9,757.19,0,6814.71,Consumer,4,no,express
+ORD-10347,2025-10-26,Aswan,Store,Keyboard,9,1688.98,5,14440.78,Consumer,5,yes,express
+ORD-10348,2025-07-06,Mansoura,Web,Docking station,3,1798.47,5,5125.64,Enterprise,,yes,express;insurance
+ORD-10349,2025-02-02,Mansoura,Mobile app,Webcam,8,1333.34,5,10133.38,Enterprise,4,no,insurance
+ORD-10350,2025-02-07,Alexandria,Mobile app,Laptop,7,1101.59,15,6554.46,Consumer,3,no,express
+ORD-10351,2025-01-06,Cairo,Partner,Monitor,4,1486.62,0,5946.48,Consumer,1,no,express
+ORD-10352,2025-09-02,Cairo,Web,Webcam,2,403.97,20,646.35,Enterprise,2,yes,insurance
+ORD-10353,2025-01-07,Cairo,Web,Docking station,9,1200.51,10,9724.13,Enterprise,4,yes,
+ORD-10354,2025-11-16,Giza,Web,Docking station,4,104.29,20,333.73,Consumer,,no,express;insurance
+ORD-10355,2025-04-22,Mansoura,Web,Docking station,9,708.65,0,6377.85,Consumer,5,yes,gift-wrap;insurance
+ORD-10356,2025-05-26,Giza,Store,Monitor,8,1175.83,0,9406.64,Consumer,3,yes,express;gift-wrap
+ORD-10357,2025-03-05,Aswan,Partner,Headphones,7,1759.78,10,11086.61,Consumer,4,yes,express;insurance
+ORD-10358,2025-01-21,Alexandria,Partner,Laptop,3,1198.45,0,3595.35,Small business,4,no,gift-wrap;insurance
+ORD-10359,2025-01-20,Giza,Mobile app,Headphones,3,1864.81,15,4755.27,Small business,,no,express
+ORD-10360,2025-01-12,Mansoura,Store,Monitor,9,1690.76,20,12173.47,Consumer,5,no,
+ORD-10361,2025-03-29,  cairo ,Store,Headphones,6,735.51,10,3971.75,Consumer,,no,
+ORD-10362,2025-02-02,Aswan,Partner,Docking station,2,1251.94,0,2503.88,Small business,3,no,express;insurance
+ORD-10363,2025-03-07,Alexandria,Mobile app,Webcam,5,1445.76,0,7228.8,Enterprise,3,yes,express
+ORD-10364,2025-11-30,Giza,Mobile app,Webcam,2,1160.06,15,1972.1,Enterprise,4,yes,express;gift-wrap
+ORD-10365,2025-10-07,Cairo,Web,Monitor,9,267.67,5,2288.58,Consumer,5,no,express;gift-wrap
+ORD-10366,2025-05-16,Giza,Mobile app,Headphones,2,1644.81,5,3125.14,Small business,5,yes,express
+ORD-10367,2025-03-01,Alexandria,Store,Keyboard,1,1616.0,0,1616.0,Enterprise,4,no,gift-wrap;insurance
+ORD-10368,2025-04-08,Cairo,Web,Laptop,7,527.25,0,3690.75,Consumer,5,yes,gift-wrap;insurance
+ORD-10369,2025-01-13,Giza,Mobile app,Keyboard,6,1057.61,0,6345.66,Small business,5,no,express
+ORD-10370,2025-09-30,Cairo,Mobile app,Keyboard,7,1775.35,0,12427.45,Small business,5,no,gift-wrap;insurance
+ORD-10371,2025-05-09,Mansoura,Web,Laptop,2,1281.09,20,2049.74,Small business,5,yes,insurance
+ORD-10372,2025-09-12,Cairo,Partner,Laptop,7,276.69,5,1839.99,Small business,5,no,express;gift-wrap
+ORD-10373,2025-03-07,Alexandria,Store,Headphones,8,499.91,0,3999.28,Small business,4,no,express;insurance
+ORD-10374,2025-04-26,Aswan,Partner,Laptop,1,1796.4,10,1616.76,Consumer,4,no,express;gift-wrap
+ORD-10375,2025-02-17,Mansoura,Partner,Webcam,3,196.96,5,561.34,Small business,4,no,express;insurance
+ORD-10376,2025-07-09,Cairo,Partner,Headphones,5,391.15,0,1955.75,Enterprise,3,no,express;insurance
+ORD-10377,2025-01-22,Aswan,Partner,Webcam,3,1258.09,0,3774.27,Small business,2,yes,express;insurance
+ORD-10378,2025-04-09,  alexandria ,Partner,Webcam,2,886.86,20,1418.98,Consumer,,no,gift-wrap;insurance
+ORD-10379,2025-06-15,Aswan,Web,Headphones,1,1309.58,0,1309.58,Consumer,,no,insurance
+ORD-10380,2025-07-16,Aswan,Partner,Webcam,4,1203.05,0,4812.2,Small business,,no,insurance
+ORD-10381,2025-05-24,Alexandria,Store,Laptop,7,386.62,5,2571.02,Consumer,3,no,express
+ORD-10382,2025-01-06,Alexandria,Store,Docking station,8,934.12,10,6725.66,Consumer,4,no,
+ORD-10383,2025-03-08,Giza,Mobile app,Monitor,9,308.88,0,2779.92,Consumer,3,no,insurance
+ORD-10384,2025-04-01,Cairo,Partner,Headphones,5,1694.61,15,7202.09,Enterprise,4,no,insurance
+ORD-10385,2025-02-23,Cairo,Web,Laptop,5,189.78,20,759.12,Consumer,4,no,
+ORD-10386,2025-07-17,Giza,Web,Headphones,4,979.25,10,3525.3,Small business,2,no,express;gift-wrap
+ORD-10387,2025-11-05,Giza,Mobile app,Webcam,5,1244.0,5,5909.0,Enterprise,5,yes,express;insurance
+ORD-10388,2025-02-04,Aswan,Mobile app,Webcam,6,1531.26,0,9187.56,Small business,2,no,gift-wrap;insurance
+ORD-10389,2025-05-05,Mansoura,Mobile app,Docking station,7,797.93,0,5585.51,Enterprise,5,no,express;insurance
+ORD-10390,2025-07-09,Mansoura,Store,Monitor,4,1237.23,0,4948.92,Enterprise,4,no,insurance
+ORD-10391,2025-12-02,Cairo,Partner,Keyboard,9,714.45,15,5465.54,Small business,2,no,express;insurance
+ORD-10392,2025-01-15,Alexandria,Web,Webcam,5,1597.39,15,6788.91,Small business,5,no,gift-wrap;insurance
+ORD-10393,2025-05-16,Alexandria,Partner,Webcam,1,424.9,0,424.9,Consumer,1,no,express;gift-wrap
+ORD-10394,2025-01-08,Alexandria,Mobile app,Laptop,3,483.14,0,1449.42,Consumer,5,yes,express;gift-wrap
+ORD-10395,2025-02-17,Cairo,Mobile app,Headphones,6,194.96,0,1169.76,Small business,1,no,gift-wrap;insurance
+ORD-10396,2025-02-03,Cairo,Store,Laptop,2,1208.26,15,2054.04,Small business,4,no,
+ORD-10397,2025-09-14,Alexandria,Web,Monitor,7,768.83,15,114363.5,Small business,5,yes,express;gift-wrap
+ORD-10398,2025-02-08,Aswan,Partner,Headphones,4,1205.3,20,3856.96,Consumer,1,no,express
+ORD-10399,2025-10-31,Alexandria,Partner,Monitor,5,982.4,10,4420.8,Consumer,3,yes,express;insurance
+ORD-10400,2025-01-18,Alexandria,Mobile app,Webcam,8,1191.08,0,9528.64,Consumer,5,no,express
+ORD-10401,2025-02-06,Alexandria,Store,Webcam,5,789.59,10,3553.16,Consumer,3,no,gift-wrap;insurance
+ORD-10402,2025-01-31,Giza,Mobile app,Monitor,4,909.63,0,3638.52,Enterprise,2,no,gift-wrap;insurance
+ORD-10403,2025-02-13,Cairo,Partner,Headphones,8,182.75,20,1169.6,Small business,5,no,insurance
+ORD-10404,2025-08-08,Giza,Store,Docking station,1,253.11,5,240.45,Consumer,5,no,
+ORD-10405,2025-03-13,Cairo,Web,Keyboard,2,1628.46,15,2768.38,Consumer,1,yes,insurance
+ORD-10406,2025-02-23,  cairo ,Mobile app,Docking station,2,1348.29,0,2696.58,Consumer,1,no,express
+ORD-10407,2025-07-23,Mansoura,Store,Laptop,4,902.87,10,3250.33,Small business,5,no,express
+ORD-10408,2025-04-10,Aswan,Partner,Headphones,4,1410.55,0,5642.2,Enterprise,,yes,gift-wrap;insurance
+ORD-10409,2025-05-12,Cairo,Partner,Webcam,3,1856.27,10,5011.93,Enterprise,4,no,express
+ORD-10410,2025-08-08,Cairo,Mobile app,Docking station,6,79.16,20,379.97,Small business,3,yes,express
+ORD-10411,2025-06-17,Giza,Store,Keyboard,6,785.72,0,4714.32,Enterprise,5,yes,insurance
+ORD-10412,2025-11-27,Aswan,Mobile app,Webcam,1,1882.78,15,1600.36,Small business,4,no,
+ORD-10413,2025-06-21,Mansoura,Store,Monitor,4,1051.99,0,4207.96,Consumer,3,no,gift-wrap;insurance
+ORD-10414,2025-03-18,Aswan,Web,Docking station,8,1800.94,5,13687.14,Small business,5,no,express
+ORD-10415,2025-02-07,Cairo,Web,Laptop,4,740.85,10,2667.06,Small business,3,no,express;insurance
+ORD-10416,2025-07-30,Giza,Partner,Keyboard,8,646.09,0,5168.72,Enterprise,5,no,express;gift-wrap
+ORD-10417,2025-11-09,Aswan,Web,Headphones,8,826.2,15,5618.16,Enterprise,5,no,gift-wrap;insurance
+ORD-10418,2025-03-10,  aswan ,Partner,Laptop,3,849.94,0,2549.82,Consumer,5,no,express
+ORD-10419,2025-11-11,Cairo,Partner,Monitor,7,1231.98,0,8623.86,Small business,5,no,gift-wrap;insurance
+ORD-10017,2025-05-02,Alexandria,Store,Webcam,1,1880.87,20,1504.7,Enterprise,5,no,
+ORD-10042,2025-12-01,Alexandria,Web,Monitor,6,1825.51,5,10405.41,Enterprise,3,yes,

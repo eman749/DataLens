@@ -1,0 +1,20 @@
+# Core
+streamlit>=1.32
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+plotly>=5.18
+
+# Excel reading and writing
+openpyxl>=3.1
+XlsxWriter>=3.1
+# xlrd>=2.0  # optional: legacy .xls input
+
+# Chart image export for the PDF report (optional: the app falls back to HTML charts)
+# kaleido>=0.2.1  # optional: PNG chart export
+
+# PDF report
+# reportlab>=3.6  # optional: direct PDF export
+
+# Tests only
+pytest>=7.4

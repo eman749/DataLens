@@ -1,0 +1,261 @@
+employee_id,name,department,hire_date,salary,performance_score,remote,city,skills,notes
+EMP-200,Employee 000,Finance,2017-02-04,-12989.34,,yes,Riyadh,python;docker;aws,part-time contract
+EMP-201,Employee 001,Design,2025-03-17,28823.93,,yes,Riyadh,salesforce;excel,
+EMP-202,Employee 002,Engineering,2015-04-06,42299.6,unknown,yes,Riyadh,python;docker;aws,
+EMP-203,Employee 003,Finance,2016-09-19,17796.29,,yes,Dubai,figma;ux,part-time contract
+EMP-204,Employee 004,People,2018-02-04,28639.48,3.0,yes,Cairo,salesforce;excel,part-time contract
+EMP-205,Employee 005,Design,2017-08-28,34253.22,3.5,,Alexandria,figma;ux,part-time contract
+EMP-206,Employee 006,Design,2017-04-07,42228.36,4.5,,Riyadh,java;spring,
+EMP-207,Employee 007,Sales,2019-10-05,25840.41,3.0,no,Cairo,python;docker;aws,
+EMP-208,Employee 008,Engineering,2021-04-09,25811.47,unknown,yes,Riyadh,salesforce;excel,needs visa sponsorship
+EMP-209,Employee 009,People,2017-03-25,23523.27,,no,Remote,excel;sql,needs visa sponsorship
+EMP-210,Employee 010,Sales,2022-02-13,28745.59,4.0,yes,Riyadh,salesforce;excel,
+EMP-211,Employee 011,Support,2019-12-07,31719.13,5.0,no,Dubai,salesforce;excel,needs visa sponsorship
+EMP-212,Employee 012,Finance,2021-08-21,17417.56,4.0,,Dubai,python;sql,needs visa sponsorship
+EMP-213,Employee 013,Engineering,2019-10-08,27401.64,unknown,,Dubai,java;spring,
+EMP-214,Employee 014,Support,2021-06-03,25493.07,4.5,no,Riyadh,java;spring,part-time contract
+EMP-215,Employee 015,People,2019-11-07,27221.66,3.5,,Cairo,java;spring,
+EMP-216,Employee 016,People,2024-07-20,21560.81,3.5,no,Alexandria,excel;sql,part-time contract
+EMP-217,Employee 017,Support,2018-03-16,32753.84,,yes,Riyadh,salesforce;excel,needs visa sponsorship
+EMP-218,Employee 018,Support,2019-01-28,26215.05,,no,Dubai,python;sql,needs visa sponsorship
+EMP-219,Employee 019,Sales,2021-10-31,27757.76,,no,Cairo,salesforce;excel,needs visa sponsorship
+EMP-220,Employee 020,Engineering,2025-03-28,27032.15,4.0,no,Alexandria,java;spring,needs visa sponsorship
+EMP-221,Employee 021,Engineering,2017-05-08,26990.78,,yes,Alexandria,salesforce;excel,
+EMP-222,Employee 022,Design,2017-12-16,45267.67,3.0,yes,Riyadh,excel;sql,
+EMP-223,Employee 023,Design,2017-03-01,44628.54,4.5,,Dubai,python;docker;aws,
+EMP-224,Employee 024,People,2023-06-14,30005.24,3.0,yes,Alexandria,python;sql,
+EMP-225,Employee 025,Engineering,2022-10-15,32225.55,3.0,no,Alexandria,python;sql,
+EMP-226,Employee 026,Design,2022-07-17,33575.66,,no,Remote,python;docker;aws,needs visa sponsorship
+EMP-227,Employee 027,Sales,2020-06-01,25840.55,unknown,,Alexandria,figma;ux,
+EMP-228,Employee 028,Design,2022-01-08,27747.49,unknown,yes,Dubai,excel;sql,part-time contract
+EMP-229,Employee 029,Engineering,2024-11-19,-24873.23,unknown,no,Dubai,excel;sql,
+EMP-230,Employee 030,Engineering,2021-04-16,17509.72,3.5,,Cairo,excel;sql,part-time contract
+EMP-231,Employee 031,Finance,2024-06-20,26905.87,4.5,,Alexandria,excel;sql,needs visa sponsorship
+EMP-232,Employee 032,People,2018-09-29,49746.85,5.0,yes,Remote,python;docker;aws,
+EMP-233,Employee 033,Sales,2017-05-14,22408.34,,,Cairo,excel;sql,part-time contract
+EMP-234,Employee 034,Sales,2023-06-30,12956.4,5.0,,Dubai,salesforce;excel,
+EMP-235,Employee 035,Support,2023-06-28,22060.16,4.5,yes,Riyadh,python;docker;aws,needs visa sponsorship
+EMP-236,Employee 036,Finance,2022-11-27,31513.83,3.0,no,Remote,python;sql,part-time contract
+EMP-237,Employee 037,Support,2023-02-23,26436.22,3.0,,Dubai,java;spring,needs visa sponsorship
+EMP-238,Employee 038,ENGINEERING,2024-05-10,26897.82,4.0,no,Alexandria,excel;sql,part-time contract
+EMP-239,Employee 039,Finance,2021-05-30,21843.85,unknown,no,Dubai,java;spring,needs visa sponsorship
+EMP-240,Employee 040,Support,2022-10-27,23543.57,3.5,,Remote,python;sql,part-time contract
+EMP-241,Employee 041,Finance,2016-06-21,28769.88,,no,Alexandria,salesforce;excel,part-time contract
+EMP-242,Employee 042,Engineering,2015-04-15,43019.51,3.0,yes,Dubai,excel;sql,needs visa sponsorship
+EMP-243,Employee 043,People,2018-04-06,37124.74,5.0,yes,Alexandria,java;spring,
+EMP-244,Employee 044,People,2020-08-10,27652.12,3.5,no,Alexandria,salesforce;excel,needs visa sponsorship
+EMP-245,Employee 045,Engineering,2025-03-01,33380.04,4.0,yes,Dubai,excel;sql,part-time contract
+EMP-246,Employee 046,Support,2019-09-02,41954.81,unknown,no,Alexandria,java;spring,needs visa sponsorship
+EMP-247,Employee 047,Support,2017-03-13,19598.22,3.5,,Cairo,excel;sql,needs visa sponsorship
+EMP-248,Employee 048,Support,2025-04-05,34608.56,4.0,,Remote,python;sql,part-time contract
+EMP-249,Employee 049,Support,2021-08-11,35698.18,4.0,yes,Remote,python;docker;aws,
+EMP-250,Employee 050,Design,2018-03-03,36682.65,4.0,yes,Remote,figma;ux,needs visa sponsorship
+EMP-251,Employee 051,Engineering,2020-02-08,26162.94,5.0,,Remote,python;docker;aws,part-time contract
+EMP-252,Employee 052,Design,2024-09-03,25156.27,3.5,no,Remote,java;spring,
+EMP-253,Employee 053,People,2015-09-21,23198.47,3.5,,Cairo,figma;ux,part-time contract
+EMP-254,Employee 054,Finance,2023-06-13,34945.7,3.0,yes,Riyadh,java;spring,part-time contract
+EMP-255,Employee 055,Engineering,2019-10-14,16558.78,4.0,no,Riyadh,java;spring,
+EMP-256,Employee 056,Finance,2025-02-13,25247.18,5.0,yes,Alexandria,figma;ux,
+EMP-257,Employee 057,Design,2017-12-31,17243.99,unknown,,Remote,java;spring,needs visa sponsorship
+EMP-258,Employee 058,Support,2015-04-21,43461.81,3.0,,Remote,excel;sql,
+EMP-259,Employee 059,Support,2022-06-03,-34955.73,3.0,yes,Dubai,excel;sql,part-time contract
+EMP-260,Employee 060,People,2019-03-03,26293.13,4.0,no,Riyadh,figma;ux,
+EMP-261,Employee 061,Design,2016-03-28,16734.98,,yes,Alexandria,salesforce;excel,part-time contract
+EMP-262,Employee 062,Finance,2021-04-14,17961.22,unknown,yes,Alexandria,python;docker;aws,
+EMP-263,Employee 063,Design,2015-01-24,28215.9,,no,Alexandria,python;sql,needs visa sponsorship
+EMP-264,Employee 064,Finance,2018-10-06,25406.18,,yes,Dubai,excel;sql,
+EMP-265,Employee 065,Engineering,2017-01-11,28387.98,4.0,yes,Remote,python;sql,needs visa sponsorship
+EMP-266,Employee 066,People,2023-06-18,24123.74,3.5,,Alexandria,figma;ux,needs visa sponsorship
+EMP-267,Employee 067,Support,2025-03-15,38062.55,5.0,no,Alexandria,excel;sql,
+EMP-268,Employee 068,Support,2024-07-03,26597.7,,yes,Remote,excel;sql,
+EMP-269,Employee 069,SALES,2020-11-03,13247.38,unknown,yes,Riyadh,python;docker;aws,
+EMP-270,Employee 070,Design,2019-11-10,27443.04,4.5,yes,Alexandria,java;spring,needs visa sponsorship
+EMP-271,Employee 071,Engineering,2015-12-26,37883.42,4.0,no,Remote,figma;ux,needs visa sponsorship
+EMP-272,Employee 072,People,2017-06-30,37079.38,3.0,yes,Cairo,python;sql,
+EMP-273,Employee 073,Finance,2017-12-13,30204.01,3.0,no,Riyadh,java;spring,needs visa sponsorship
+EMP-274,Employee 074,Sales,2022-07-06,38311.63,3.0,,Dubai,figma;ux,
+EMP-275,Employee 075,Engineering,2016-06-04,22739.41,3.0,,Alexandria,excel;sql,part-time contract
+EMP-276,Employee 076,Engineering,2023-11-12,29384.25,3.0,yes,Riyadh,java;spring,needs visa sponsorship
+EMP-277,Employee 077,Sales,2024-04-22,23818.07,unknown,no,Alexandria,python;docker;aws,needs visa sponsorship
+EMP-278,Employee 078,DESIGN,2016-01-10,18808.46,3.5,,Remote,java;spring,
+EMP-279,Employee 079,Engineering,2016-01-12,25398.43,3.0,yes,Cairo,salesforce;excel,
+EMP-280,Employee 080,Sales,2018-07-27,36544.68,5.0,no,Riyadh,excel;sql,
+EMP-281,Employee 081,Sales,2020-06-01,15716.73,3.5,no,Remote,excel;sql,part-time contract
+EMP-282,Employee 082,Finance,2021-12-12,26175.98,4.5,no,Riyadh,figma;ux,
+EMP-283,Employee 083,Finance,2016-05-02,38483.38,unknown,no,Remote,excel;sql,needs visa sponsorship
+EMP-284,Employee 084,Design,2024-10-10,19291.74,4.5,,Cairo,salesforce;excel,needs visa sponsorship
+EMP-285,Employee 085,Sales,2017-05-22,27406.55,,no,Remote,python;docker;aws,needs visa sponsorship
+EMP-286,Employee 086,Engineering,2023-03-23,18465.03,4.5,,Remote,java;spring,needs visa sponsorship
+EMP-287,Employee 087,PEOPLE,2021-02-24,14128.99,4.0,no,Cairo,python;docker;aws,part-time contract
+EMP-288,Employee 088,Finance,2024-09-26,43900.21,4.0,no,Cairo,java;spring,part-time contract
+EMP-289,Employee 089,People,2016-02-23,24605.17,4.0,no,Cairo,java;spring,
+EMP-290,Employee 090,Sales,2024-09-23,35167.81,3.5,,Alexandria,java;spring,
+EMP-291,Employee 091,Sales,2025-05-04,26055.6,3.5,no,Cairo,figma;ux,
+EMP-292,Employee 092,Support,2016-09-15,29241.52,4.0,no,Riyadh,python;docker;aws,part-time contract
+EMP-293,Employee 093,Sales,2019-05-25,19368.21,4.5,yes,Remote,python;sql,needs visa sponsorship
+EMP-294,Employee 094,Sales,2015-05-24,-23876.55,unknown,,Riyadh,figma;ux,needs visa sponsorship
+EMP-295,Employee 095,Engineering,2024-08-04,23898.97,3.5,yes,Dubai,excel;sql,part-time contract
+EMP-296,Employee 096,Sales,2021-05-30,22100.17,5.0,no,Cairo,figma;ux,
+EMP-297,Employee 097,Support,2019-09-02,39519.14,3.0,yes,Cairo,salesforce;excel,needs visa sponsorship
+EMP-298,Employee 098,Design,2019-09-27,28483.39,3.0,,Riyadh,salesforce;excel,needs visa sponsorship
+EMP-299,Employee 099,Support,2020-05-16,39963.27,3.0,yes,Dubai,python;docker;aws,
+EMP-300,Employee 100,Finance,2023-09-22,19771.24,3.5,yes,Remote,java;spring,needs visa sponsorship
+EMP-301,Employee 101,Engineering,2024-10-08,22084.9,3.0,yes,Cairo,python;sql,
+EMP-302,Employee 102,SALES,2019-08-08,20571.07,5.0,no,Alexandria,python;sql,part-time contract
+EMP-303,Employee 103,Finance,2019-03-03,27636.15,5.0,yes,Alexandria,python;docker;aws,needs visa sponsorship
+EMP-304,Employee 104,Sales,2021-04-09,21218.74,unknown,no,Cairo,salesforce;excel,part-time contract
+EMP-305,Employee 105,Finance,2016-07-17,25148.45,,yes,Remote,figma;ux,needs visa sponsorship
+EMP-306,Employee 106,Engineering,2019-01-18,28133.8,3.5,,Riyadh,python;docker;aws,needs visa sponsorship
+EMP-307,Employee 107,Support,2016-12-06,28759.63,4.5,yes,Remote,java;spring,
+EMP-308,Employee 108,Engineering,2024-12-13,41214.02,4.5,,Dubai,figma;ux,part-time contract
+EMP-309,Employee 109,Design,2016-12-15,24659.98,4.0,,Riyadh,figma;ux,part-time contract
+EMP-310,Employee 110,Finance,2022-05-21,20200.49,3.5,,Dubai,java;spring,part-time contract
+EMP-311,Employee 111,Engineering,2018-06-18,27532.26,3.5,,Riyadh,excel;sql,
+EMP-312,Employee 112,People,2024-04-23,26015.44,4.5,no,Riyadh,figma;ux,
+EMP-313,Employee 113,People,2015-11-27,32234.38,3.0,,Riyadh,java;spring,
+EMP-314,Employee 114,Sales,2015-10-15,35456.64,3.0,,Alexandria,python;docker;aws,
+EMP-315,Employee 115,People,2017-09-04,43147.39,3.5,no,Remote,excel;sql,
+EMP-316,Employee 116,Design,2015-09-28,29617.39,3.0,yes,Remote,java;spring,needs visa sponsorship
+EMP-317,Employee 117,Sales,2025-02-25,26967.8,3.5,no,Riyadh,salesforce;excel,part-time contract
+EMP-318,Employee 118,Engineering,2023-03-18,26253.54,unknown,,Dubai,excel;sql,part-time contract
+EMP-319,Employee 119,Design,2021-02-01,35521.25,,no,Alexandria,figma;ux,needs visa sponsorship
+EMP-320,Employee 120,Sales,2024-04-27,23198.14,3.0,yes,Cairo,figma;ux,needs visa sponsorship
+EMP-321,Employee 121,Sales,2018-11-26,27683.08,3.0,,Remote,python;docker;aws,
+EMP-322,Employee 122,Design,2023-03-19,45844.95,,yes,Dubai,figma;ux,needs visa sponsorship
+EMP-323,Employee 123,Finance,2017-03-21,17029.5,3.5,no,Riyadh,python;sql,needs visa sponsorship
+EMP-324,Employee 124,Sales,2016-05-11,19299.69,3.5,no,Dubai,python;sql,needs visa sponsorship
+EMP-325,Employee 125,Sales,2016-07-18,28966.09,5.0,,Alexandria,java;spring,
+EMP-326,Employee 126,Sales,2016-01-27,31069.58,4.5,,Dubai,figma;ux,
+EMP-327,Employee 127,Design,2020-09-18,14800.22,4.0,yes,Dubai,python;docker;aws,needs visa sponsorship
+EMP-328,Employee 128,Design,2023-02-04,22836.8,5.0,yes,Dubai,java;spring,part-time contract
+EMP-329,Employee 129,Support,2015-03-10,25267.04,,yes,Dubai,python;sql,part-time contract
+EMP-330,Employee 130,Finance,2019-11-19,31169.43,unknown,,Alexandria,excel;sql,
+EMP-331,Employee 131,People,2016-03-03,43363.5,3.0,,Alexandria,java;spring,needs visa sponsorship
+EMP-332,Employee 132,Design,2024-02-10,27558.74,,yes,Alexandria,figma;ux,
+EMP-333,Employee 133,Engineering,2024-05-07,23868.12,4.5,yes,Remote,python;sql,needs visa sponsorship
+EMP-334,Employee 134,Support,2017-09-20,31452.26,3.5,yes,Cairo,salesforce;excel,part-time contract
+EMP-335,Employee 135,Engineering,2020-07-01,14004.21,3.5,yes,Remote,python;sql,needs visa sponsorship
+EMP-336,Employee 136,Support,2020-12-25,21921.28,,,Dubai,java;spring,needs visa sponsorship
+EMP-337,Employee 137,Finance,2024-04-26,32872.61,4.0,yes,Dubai,python;docker;aws,
+EMP-338,Employee 138,PEOPLE,2017-06-02,16574.6,5.0,,Cairo,python;sql,part-time contract
+EMP-339,Employee 139,Sales,2019-10-31,30830.31,3.0,no,Dubai,java;spring,
+EMP-340,Employee 140,Design,2016-06-20,34779.3,3.5,yes,Dubai,java;spring,
+EMP-341,Employee 141,People,2019-04-14,21198.94,4.0,,Riyadh,figma;ux,needs visa sponsorship
+EMP-342,Employee 142,Engineering,2022-07-08,30348.05,,,Alexandria,python;sql,
+EMP-343,Employee 143,People,2018-05-09,-29271.58,unknown,no,Alexandria,excel;sql,needs visa sponsorship
+EMP-344,Employee 144,People,2019-08-27,31562.73,4.5,no,Dubai,python;sql,needs visa sponsorship
+EMP-345,Employee 145,Design,2017-03-29,25241.38,unknown,,Dubai,python;docker;aws,part-time contract
+EMP-346,Employee 146,Finance,2016-03-24,16803.74,3.5,yes,Dubai,python;docker;aws,part-time contract
+EMP-347,Employee 147,Sales,2021-10-07,21255.24,4.5,yes,Remote,figma;ux,
+EMP-348,Employee 148,FINANCE,2015-12-01,37536.68,4.0,,Dubai,java;spring,
+EMP-349,Employee 149,Engineering,2016-03-23,30060.03,5.0,,Cairo,python;docker;aws,needs visa sponsorship
+EMP-350,Employee 150,Design,2015-12-30,33126.38,3.0,yes,Riyadh,figma;ux,part-time contract
+EMP-351,Employee 151,Finance,2018-04-01,28510.71,4.5,no,Remote,excel;sql,
+EMP-352,Employee 152,Sales,2015-07-12,5279.45,unknown,no,Remote,excel;sql,
+EMP-353,Employee 153,Engineering,2015-09-20,18457.3,3.5,,Remote,java;spring,needs visa sponsorship
+EMP-354,Employee 154,Sales,2019-11-26,37847.12,5.0,no,Riyadh,python;sql,
+EMP-355,Employee 155,Finance,2017-07-26,29331.37,4.0,,Riyadh,salesforce;excel,part-time contract
+EMP-356,Employee 156,Sales,2019-08-16,37250.46,5.0,yes,Dubai,python;docker;aws,needs visa sponsorship
+EMP-357,Employee 157,Finance,2016-07-06,22431.48,unknown,yes,Riyadh,python;sql,
+EMP-358,Employee 158,Sales,2016-12-19,19197.63,4.5,no,Alexandria,java;spring,part-time contract
+EMP-359,Employee 159,Engineering,2023-12-26,38591.03,4.5,,Riyadh,java;spring,needs visa sponsorship
+EMP-360,Employee 160,Engineering,2019-05-25,20667.32,unknown,,Remote,python;docker;aws,part-time contract
+EMP-361,Employee 161,Finance,2019-06-09,33986.04,3.5,,Remote,excel;sql,needs visa sponsorship
+EMP-362,Employee 162,Engineering,2017-09-12,26537.09,3.5,no,Remote,python;docker;aws,needs visa sponsorship
+EMP-363,Employee 163,Sales,2019-02-18,24731.53,,yes,Riyadh,java;spring,
+EMP-364,Employee 164,Design,2025-01-02,22345.39,3.0,,Alexandria,figma;ux,part-time contract
+EMP-365,Employee 165,Finance,2024-07-05,25425.76,,no,Remote,python;sql,needs visa sponsorship
+EMP-366,Employee 166,Design,2015-02-19,34022.25,4.5,,Dubai,python;sql,
+EMP-367,Employee 167,Design,2017-09-12,-26008.12,3.0,no,Dubai,excel;sql,part-time contract
+EMP-368,Employee 168,Finance,2020-01-11,22545.0,3.0,yes,Riyadh,python;sql,part-time contract
+EMP-369,Employee 169,People,2024-12-01,51211.61,5.0,yes,Dubai,figma;ux,part-time contract
+EMP-370,Employee 170,Support,2019-06-23,30078.88,,,Remote,excel;sql,needs visa sponsorship
+EMP-371,Employee 171,Design,2021-05-10,31309.77,3.0,,Remote,excel;sql,
+EMP-372,Employee 172,Engineering,2022-12-03,27140.29,4.0,no,Riyadh,python;docker;aws,needs visa sponsorship
+EMP-373,Employee 173,Support,2021-05-09,6466.48,3.0,,Riyadh,figma;ux,
+EMP-374,Employee 174,Design,2022-08-07,31671.96,4.5,,Remote,figma;ux,needs visa sponsorship
+EMP-375,Employee 175,People,2023-11-23,25060.41,,yes,Cairo,figma;ux,needs visa sponsorship
+EMP-376,Employee 176,Engineering,2015-05-07,38239.28,3.0,no,Alexandria,figma;ux,
+EMP-377,Employee 177,Finance,2018-10-22,29152.06,4.5,no,Dubai,python;sql,part-time contract
+EMP-378,Employee 178,FINANCE,2015-06-02,4274.08,4.0,yes,Cairo,python;sql,
+EMP-379,Employee 179,Support,2020-06-29,9158.89,4.0,yes,Riyadh,python;docker;aws,part-time contract
+EMP-380,Employee 180,SALES,2019-04-20,21596.28,4.5,,Riyadh,python;docker;aws,
+EMP-381,Employee 181,Support,2022-05-21,21344.56,unknown,no,Riyadh,excel;sql,
+EMP-382,Employee 182,Engineering,2020-04-07,46216.06,3.0,,Dubai,java;spring,part-time contract
+EMP-383,Employee 183,Sales,2015-01-12,8844.98,3.5,no,Riyadh,python;docker;aws,needs visa sponsorship
+EMP-384,Employee 184,Engineering,2023-07-16,25645.45,3.5,,Dubai,excel;sql,part-time contract
+EMP-385,Employee 185,Engineering,2024-11-24,26212.63,unknown,,Alexandria,excel;sql,part-time contract
+EMP-386,Employee 186,Support,2025-02-13,14246.54,3.0,yes,Remote,java;spring,part-time contract
+EMP-387,Employee 187,Engineering,2017-09-27,25070.59,unknown,yes,Remote,figma;ux,part-time contract
+EMP-388,Employee 188,Support,2023-05-13,24904.0,4.0,,Riyadh,figma;ux,
+EMP-389,Employee 189,Design,2024-12-09,17402.28,4.0,yes,Dubai,figma;ux,part-time contract
+EMP-390,Employee 190,Sales,2015-03-18,12195.92,3.0,yes,Cairo,python;docker;aws,part-time contract
+EMP-391,Employee 191,People,2015-09-21,25203.41,3.0,yes,Dubai,figma;ux,needs visa sponsorship
+EMP-392,Employee 192,Finance,2021-07-05,40713.32,,yes,Dubai,python;sql,
+EMP-393,Employee 193,Design,2017-07-27,15784.25,3.0,no,Cairo,figma;ux,needs visa sponsorship
+EMP-394,Employee 194,People,2024-01-19,35984.75,3.5,no,Dubai,java;spring,
+EMP-395,Employee 195,People,2018-02-03,27235.11,5.0,,Alexandria,figma;ux,part-time contract
+EMP-396,Employee 196,Sales,2017-09-19,27378.47,3.5,no,Cairo,salesforce;excel,needs visa sponsorship
+EMP-397,Employee 197,Engineering,2025-04-26,26284.47,4.5,,Alexandria,python;docker;aws,
+EMP-398,Employee 198,Engineering,2024-11-12,30617.4,3.0,yes,Dubai,python;sql,
+EMP-399,Employee 199,Design,2015-08-04,33549.6,4.5,,Dubai,python;sql,
+EMP-400,Employee 200,Support,2017-09-18,19798.93,4.5,,Remote,java;spring,
+EMP-401,Employee 201,Support,2019-09-11,22958.88,unknown,yes,Alexandria,python;docker;aws,needs visa sponsorship
+EMP-402,Employee 202,Support,2024-09-09,39378.64,5.0,yes,Cairo,python;docker;aws,
+EMP-403,Employee 203,Finance,2019-10-18,16703.99,4.0,no,Cairo,figma;ux,part-time contract
+EMP-404,Employee 204,People,2016-10-03,-22157.72,4.5,no,Dubai,java;spring,
+EMP-405,Employee 205,Finance,2023-04-21,27589.91,4.5,,Alexandria,salesforce;excel,needs visa sponsorship
+EMP-406,Employee 206,Finance,2018-08-22,18462.99,,,Dubai,excel;sql,part-time contract
+EMP-407,Employee 207,Design,2017-11-06,31365.7,,yes,Dubai,java;spring,
+EMP-408,Employee 208,Sales,2024-03-10,9604.54,4.5,yes,Dubai,python;docker;aws,part-time contract
+EMP-409,Employee 209,Design,2022-08-26,28348.87,3.0,,Alexandria,salesforce;excel,needs visa sponsorship
+EMP-410,Employee 210,Design,2021-06-19,20805.86,4.5,no,Dubai,python;sql,
+EMP-411,Employee 211,Engineering,2016-04-15,16343.22,4.5,no,Remote,excel;sql,needs visa sponsorship
+EMP-412,Employee 212,People,2022-01-11,18530.63,4.0,no,Remote,python;docker;aws,part-time contract
+EMP-413,Employee 213,SUPPORT,2020-08-08,21908.88,3.5,,Cairo,figma;ux,
+EMP-414,Employee 214,Sales,2015-11-19,33072.41,4.5,,Dubai,excel;sql,
+EMP-415,Employee 215,Engineering,2016-12-08,23761.95,unknown,yes,Dubai,figma;ux,part-time contract
+EMP-416,Employee 216,People,2015-10-02,33020.51,3.0,yes,Cairo,python;docker;aws,needs visa sponsorship
+EMP-417,Employee 217,Engineering,2019-07-09,34196.48,4.0,no,Dubai,figma;ux,needs visa sponsorship
+EMP-418,Employee 218,Design,2016-10-14,31965.57,4.0,yes,Riyadh,java;spring,part-time contract
+EMP-419,Employee 219,Support,2015-09-24,18939.13,4.0,,Remote,excel;sql,
+EMP-420,Employee 220,People,2021-03-22,24701.94,3.0,yes,Dubai,java;spring,needs visa sponsorship
+EMP-421,Employee 221,People,2018-05-20,33621.59,5.0,,Alexandria,salesforce;excel,
+EMP-422,Employee 222,People,2021-04-17,28782.53,4.5,yes,Cairo,excel;sql,
+EMP-423,Employee 223,Finance,2019-05-10,16284.38,unknown,no,Dubai,figma;ux,needs visa sponsorship
+EMP-424,Employee 224,People,2023-06-23,34471.29,3.5,no,Dubai,python;sql,part-time contract
+EMP-425,Employee 225,Sales,2022-09-20,52796.84,unknown,no,Riyadh,java;spring,
+EMP-426,Employee 226,Sales,2021-09-14,35939.43,4.5,no,Cairo,python;sql,needs visa sponsorship
+EMP-427,Employee 227,Sales,2017-03-02,45978.33,3.5,no,Remote,python;sql,needs visa sponsorship
+EMP-428,Employee 228,Finance,2016-01-30,22993.32,unknown,no,Remote,java;spring,part-time contract
+EMP-429,Employee 229,People,2018-11-08,42359.43,unknown,yes,Alexandria,salesforce;excel,
+EMP-430,Employee 230,Sales,2023-12-11,-10579.14,,,Remote,salesforce;excel,
+EMP-431,Employee 231,Finance,2018-01-20,36162.41,4.0,yes,Remote,salesforce;excel,
+EMP-432,Employee 232,Finance,2017-10-21,45498.33,4.0,,Riyadh,java;spring,
+EMP-433,Employee 233,Sales,2021-12-26,38604.39,5.0,yes,Dubai,python;docker;aws,needs visa sponsorship
+EMP-434,Employee 234,Design,2017-11-22,24812.55,3.5,yes,Alexandria,java;spring,part-time contract
+EMP-435,Employee 235,Design,2022-08-20,25418.89,4.0,no,Remote,java;spring,
+EMP-436,Employee 236,Design,2017-08-02,5171.2,unknown,no,Cairo,python;sql,needs visa sponsorship
+EMP-437,Employee 237,Sales,2016-09-01,39591.31,3.5,,Cairo,excel;sql,part-time contract
+EMP-438,Employee 238,Design,2016-06-02,24081.55,3.0,no,Remote,python;docker;aws,
+EMP-439,Employee 239,SALES,2020-07-05,39234.39,3.5,yes,Riyadh,excel;sql,
+EMP-440,Employee 240,People,2023-09-07,34269.03,4.0,yes,Cairo,figma;ux,part-time contract
+EMP-441,Employee 241,People,2019-01-21,26648.75,4.5,yes,Riyadh,python;sql,needs visa sponsorship
+EMP-442,Employee 242,People,2024-01-03,21050.43,,,Cairo,figma;ux,needs visa sponsorship
+EMP-443,Employee 243,Design,2024-08-20,29650.73,5.0,no,Alexandria,java;spring,
+EMP-444,Employee 244,People,2022-11-24,29527.29,5.0,no,Dubai,excel;sql,part-time contract
+EMP-445,Employee 245,Sales,2015-04-30,25779.75,5.0,no,Riyadh,python;sql,needs visa sponsorship
+EMP-446,Employee 246,Design,2017-04-28,27603.11,unknown,,Riyadh,salesforce;excel,
+EMP-447,Employee 247,Support,2025-01-26,-21834.88,4.5,,Cairo,excel;sql,
+EMP-448,Employee 248,Support,2024-06-07,38575.24,3.5,no,Dubai,figma;ux,
+EMP-449,Employee 249,Finance,2024-10-28,13089.8,4.5,no,Remote,python;sql,
+EMP-450,Employee 250,Engineering,2022-04-06,25317.68,5.0,,Alexandria,excel;sql,
+EMP-451,Employee 251,DESIGN,2018-09-07,31083.2,3.5,yes,Cairo,python;docker;aws,
+EMP-452,Employee 252,Engineering,2020-05-10,9599.49,unknown,yes,Dubai,salesforce;excel,part-time contract
+EMP-453,Employee 253,People,2021-03-22,29814.29,4.5,no,Alexandria,python;sql,needs visa sponsorship
+EMP-454,Employee 254,Finance,2024-01-09,18158.0,4.5,yes,Cairo,java;spring,part-time contract
+EMP-455,Employee 255,People,2020-10-31,44850.58,5.0,,Riyadh,figma;ux,part-time contract
+EMP-456,Employee 256,PEOPLE,2018-01-06,19088.68,5.0,yes,Alexandria,salesforce;excel,needs visa sponsorship
+EMP-457,Employee 257,People,2019-11-06,22439.79,5.0,no,Riyadh,python;docker;aws,
+EMP-458,Employee 258,Support,2018-05-03,-31855.44,unknown,yes,Dubai,python;docker;aws,needs visa sponsorship
+EMP-459,Employee 259,Design,2019-02-12,27311.82,5.0,yes,Alexandria,python;sql,part-time contract

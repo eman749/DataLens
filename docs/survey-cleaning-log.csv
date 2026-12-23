@@ -1,0 +1,6 @@
+﻿Operation,Before rows,After rows,Before missing,After missing,Detail
+Remove exact duplicates,10080,10037,103176,102764,
+Remove explicitly marked copies whose base ID exists,10037,10007,102764,102499,30 marked copies
+Resolve remaining repeated respondent IDs,10007,10000,102499,102455,Retain most complete response; original order breaks ties. See workbook notes.
+"Trim text, normalize case, mark clear placeholders",10000,10000,102455,102644,Keep substantive responses such as Prefer not to say and I do not use AI tools.
+Convert numerical columns and validate study ranges,10000,10000,102644,102708,No blanket IQR removal or imputation. Nonresponses remain missing; use available-case denominators.

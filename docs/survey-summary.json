@@ -1,0 +1,27 @@
+{
+  "raw_rows": 10080,
+  "cleaned_rows": 10000,
+  "columns": 24,
+  "raw_missing": 103176,
+  "cleaned_missing": 102708,
+  "raw_duplicates": 43,
+  "cleaned_duplicates": 0,
+  "salary_n": 4082,
+  "median_salary": 79610.0,
+  "mean_salary": 100208.04973052425,
+  "top_age": {
+    "Value": "25-34 years old",
+    "Count": 2952,
+    "% of non-missing responses": 30.77
+  },
+  "top_language": {
+    "Value": "JavaScript",
+    "Count": 2702,
+    "% of non-missing responses": 62.14
+  },
+  "top_trust": {
+    "Value": "I trust it when I can easily verify the output",
+    "Count": 2039,
+    "% of non-missing responses": 47.68
+  }
+}
